@@ -82,7 +82,7 @@ p{margin:0}
 .pick li{margin:2px 0}
 .pick .btn{justify-self:start;margin-top:6px}
 .small{font-size:13px;color:var(--soft)}
-.eps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
 .ep{background:var(--wall);border-radius:22px;padding:22px;display:grid;gap:8px;align-content:start}
 .ep .n{font-family:Caveat,cursive;font-size:26px;line-height:1}
 .ep p{color:var(--soft);font-size:15px}
@@ -93,9 +93,8 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);ga
 footer p{font-size:14px;opacity:.85;margin-bottom:10px}
 footer a{color:inherit}
 footer h3{color:var(--bg);margin-bottom:12px}
-@media(max-width:1100px){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.pick{grid-template-columns:120px minmax(0,1fr)}}
-@media(max-width:600px){.eps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.eps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.picks{grid-template-columns:minmax(0,1fr)}.sec-head{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.nav{flex-wrap:nowrap}.nav-r .pill{display:none}}
 @media(max-width:430px){.pick{grid-template-columns:minmax(0,1fr)}.pick .art{padding:10px}.pick .art svg{max-width:110px}.pill{padding:0 14px}}
@@ -188,7 +187,7 @@ footer h3{color:var(--bg);margin-bottom:12px}
         <p data-i="picksP">Episode 2 ended with a short list on the wall. These are the kinds of things worth looking at, with what to check before you pick one.</p>
       </div>
       <div class="picks" id="pickList"></div>
-      <p class="small" style="margin-top:16px" data-i="picksNote">The lamp and shelf buttons open the exact products from Episodes 3 and 4; the other buttons open Amazon search results for that kind of item. Prices and availability are shown on Amazon and change often.</p>
+      <p class="small" style="margin-top:16px" data-i="picksNote">The lamp, shelf and plant buttons open the exact products from Episodes 3 to 5; the kettle button opens Amazon search results. Prices and availability are shown on Amazon and change often.</p>
     </div>
   </section>
 
@@ -236,7 +235,7 @@ const T = {
     disc:"<strong>Ad disclosure:</strong> the buttons on this page are affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Mia is a fictional AI character, so nothing here is a first-hand review; check details, sizes and current prices on Amazon before you buy.",
     picksH:"From the sticky note",
     picksP:"Episode 2 ended with a short list on the wall. These are the kinds of things worth looking at, with what to check before you pick one.",
-    picksNote:"The lamp and shelf buttons open the exact products from Episodes 3 and 4; the other buttons open Amazon search results for that kind of item. Prices and availability are shown on Amazon and change often.",
+    picksNote:"The lamp, shelf and plant buttons open the exact products from Episodes 3 to 5; the kettle button opens Amazon search results. Prices and availability are shown on Amazon and change often.",
     buy:"See options on Amazon",
     epsH:"The story so far",
     epsP:"Short episodes on Instagram. Follow along to see the apartment change, one small thing at a time.",
@@ -258,7 +257,7 @@ const T = {
     disc:"<strong>Upozornění na reklamu:</strong> tlačítka na této stránce jsou affiliate odkazy. Jako partner programu Amazon Associates získávám provizi z kvalifikovaných nákupů, a to bez jakýchkoli nákladů navíc pro vás. Mia je fiktivní AI postava, takže tu nenajdete recenze z vlastní zkušenosti; podrobnosti, rozměry a aktuální ceny si před nákupem ověřte na Amazonu.",
     picksH:"Z lístečku na zdi",
     picksP:"Druhý díl skončil krátkým seznamem na zdi. Tady jsou věci, které stojí za pozornost, a na co se podívat, než si nějakou vyberete.",
-    picksNote:"Tlačítka u lampy a polic otevřou přesně ty produkty ze 3. a 4. dílu; ostatní tlačítka otevřou výsledky hledání na Amazonu. Ceny a dostupnost uvidíte na Amazonu a často se mění.",
+    picksNote:"Tlačítka u lampy, polic a rostliny otevřou přesně ty produkty ze 3. až 5. dílu; tlačítko u konvice otevře výsledky hledání na Amazonu. Ceny a dostupnost uvidíte na Amazonu a často se mění.",
     buy:"Zobrazit na Amazonu",
     epsH:"Příběh zatím",
     epsP:"Krátké díly na Instagramu. Sledujte, jak se byt mění, jedna malá věc za druhou.",
@@ -293,13 +292,13 @@ const picks = [
    cs:{ep:"ze 4. dílu", name:"Plovoucí police BAYKA, sada 2 ks",
        why:"Police ze 4. dílu: dvě rustikálně hnědé desky na skrytých držácích. Místo pro knihy, svíčku a fotku, které se vešly do dvou kufrů.",
        look:["Délka 57 cm, nosnost až 10 kg na polici","Nutné vrtání: ověřte si nájemní smlouvu a použijte vhodné hmoždinky","Velikost a barvu vyberte v nabídce"]}},
-  {art:"plant", q:"low light indoor plant easy care pot",
-   en:{ep:"from Episode 2", name:"Something green",
-       why:"Number three on the list. A plant that forgives a busy week is the easiest way to make a place feel alive.",
-       look:["Low-light tolerant: pothos, snake plant, ZZ","Pot with a drainage hole","Pet-safe if you share the flat"]},
-   cs:{ep:"ze 2. dílu", name:"Něco zeleného",
-       why:"Třetí bod na seznamu. Rostlina, která odpustí rušný týden, je nejsnazší způsob, jak byt oživit.",
-       look:["Snese málo světla: potos, tchýnin jazyk, zamiokulkas","Květináč s odtokovým otvorem","Bezpečná pro zvířata, pokud máte doma mazlíčka"]}},
+  {art:"plant", asin:"B07G7HH94S",
+   en:{ep:"from Episode 5", name:"Costa Farms golden pothos",
+       why:"The plant from Episode 5: a small live golden pothos in a decor planter, the third thing on Mia's sticky note.",
+       look:["About 8 to 10 in tall, ships live in a decor planter","Medium, indirect light; water when the topsoil is dry","Toxic to cats and dogs: keep it out of reach of pets"]},
+   cs:{ep:"z 5. dílu", name:"Potos zlatý od Costa Farms",
+       why:"Rostlina z 5. dílu: malý živý potos v dekorativním obalu, třetí věc z Miina lístečku na zdi.",
+       look:["Výška asi 20 až 25 cm, dodává se živý v obalu","Polostín; zalévejte, když povrch zeminy proschne","Jedovatý pro kočky a psy: dejte ho mimo dosah zvířat"]}},
   {art:"kettle", q:"electric kettle 1 liter stainless",
    en:{ep:"from Episode 2", name:"A simple kettle",
        why:"Mia made coffee with a saucepan. It works, but a small kettle is faster and safer on a busy morning.",
@@ -321,7 +320,10 @@ const episodes = [
    cs:{n:"3. díl", t:"První světlo", d:"Čtvrtý den, šedý večer a první odškrtnutá věc ze seznamu."}},
   {url:"https://www.instagram.com/reel/DgYwQhIoir7/",
    en:{n:"Episode 4", t:"A Place for Things", d:"Two shelves, a few screws and one crooked first try. Two down, one to go."},
-   cs:{n:"4. díl", t:"Místo pro věci", d:"Dvě police, pár šroubů a jeden křivý první pokus. Dvě věci hotové, jedna zbývá."}}
+   cs:{n:"4. díl", t:"Místo pro věci", d:"Dvě police, pár šroubů a jeden křivý první pokus. Dvě věci hotové, jedna zbývá."}},
+  {url:"https://www.instagram.com/reel/DgZcLYKhuDs/",
+   en:{n:"Episode 5", t:"Something Green", d:"A little golden pothos on the new shelf. The sticky note list is done."},
+   cs:{n:"5. díl", t:"Něco zeleného", d:"Malý potos na nové polici. Seznam na lístečku je hotový."}}
 ];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
