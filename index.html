@@ -279,13 +279,13 @@ const art = {
 };
 
 const picks = [
-  {art:"desk", asin:"B09TW8Z7R5",
-   en:{ep:"from Episode 6", name:"GreenForest no-assembly folding desk",
-       why:"The desk from Episode 6: it arrives folded flat and opens in seconds, no tools. A small work corner with room for a laptop, a notebook and a mug on the raised back shelf.",
-       look:["About 27.3 x 22 in, 31.9 in tall when open","Folds to about 1.5 in thick for storage","Black top and X-shaped metal legs; check colours and the current price in the listing"]},
-   cs:{ep:"z 6. dílu", name:"Skládací stůl GreenForest bez montáže",
-       why:"Stůl z 6. dílu: přijde složený naplocho a rozloží se za pár vteřin, bez nářadí. Malý pracovní kout pro notebook, sešit a hrnek na vyvýšené zadní poličce.",
-       look:["Asi 69 × 56 cm, po rozložení vysoký 81 cm","Složený má jen asi 4 cm, schová se kamkoli","Černá deska a kovové nohy do X; barvy a aktuální cenu ověřte v nabídce"]}},
+  {art:"kettle", q:"electric kettle 1 liter stainless",
+   en:{ep:"from Episode 2", name:"A simple kettle",
+       why:"Mia made coffee with a saucepan. It works, but a small kettle is faster and safer on a busy morning.",
+       look:["Auto shut-off and boil-dry protection","About 1 to 1.7 litres","Removable limescale filter"]},
+   cs:{ep:"ze 2. dílu", name:"Jednoduchá rychlovarná konvice",
+       why:"Mia vařila kávu v kastrůlku. Jde to, ale malá konvice je ráno rychlejší a bezpečnější.",
+       look:["Automatické vypnutí a ochrana proti chodu naprázdno","Objem zhruba 1 až 1,7 litru","Vyjímatelný filtr proti vodnímu kameni"]}},
   {art:"lamp", asin:"B074XPNS3Z",
    en:{ep:"from Episode 3", name:"Aooshine small table lamp",
        why:"The lamp from Episode 3: a tall linen shade on a small black base. Small enough to sit on a moving box next to the bed.",
@@ -307,13 +307,13 @@ const picks = [
    cs:{ep:"z 5. dílu", name:"Potos zlatý od Costa Farms",
        why:"Rostlina z 5. dílu: malý živý potos v dekorativním obalu, třetí věc z Miina lístečku na zdi.",
        look:["Výška asi 20 až 25 cm, dodává se živý v obalu","Polostín; zalévejte, když povrch zeminy proschne","Jedovatý pro kočky a psy: dejte ho mimo dosah zvířat"]}},
-  {art:"kettle", q:"electric kettle 1 liter stainless",
-   en:{ep:"from Episode 2", name:"A simple kettle",
-       why:"Mia made coffee with a saucepan. It works, but a small kettle is faster and safer on a busy morning.",
-       look:["Auto shut-off and boil-dry protection","About 1 to 1.7 litres","Removable limescale filter"]},
-   cs:{ep:"ze 2. dílu", name:"Jednoduchá rychlovarná konvice",
-       why:"Mia vařila kávu v kastrůlku. Jde to, ale malá konvice je ráno rychlejší a bezpečnější.",
-       look:["Automatické vypnutí a ochrana proti chodu naprázdno","Objem zhruba 1 až 1,7 litru","Vyjímatelný filtr proti vodnímu kameni"]}}
+  {art:"desk", asin:"B09TW8Z7R5",
+   en:{ep:"from Episode 6", name:"GreenForest no-assembly folding desk",
+       why:"The desk from Episode 6: it arrives folded flat and opens in seconds, no tools. A small work corner with room for a laptop, a notebook and a mug on the raised back shelf.",
+       look:["About 27.3 x 22 in, 31.9 in tall when open","Folds to about 1.5 in thick for storage","Black top and X-shaped metal legs; check colours and the current price in the listing"]},
+   cs:{ep:"z 6. dílu", name:"Skládací stůl GreenForest bez montáže",
+       why:"Stůl z 6. dílu: přijde složený naplocho a rozloží se za pár vteřin, bez nářadí. Malý pracovní kout pro notebook, sešit a hrnek na vyvýšené zadní poličce.",
+       look:["Asi 69 × 56 cm, po rozložení vysoký 81 cm","Složený má jen asi 4 cm, schová se kamkoli","Černá deska a kovové nohy do X; barvy a aktuální cenu ověřte v nabídce"]}}
 ];
 
 const episodes = [
@@ -357,7 +357,7 @@ function render(lang) {
   avaImg.alt = t.ava;
   const md = document.querySelector('meta[name="description"]'); if (md) md.content = t.desc;
 
-  document.getElementById("pickList").innerHTML = picks.map(p => { const x = p[lang]; return `
+  document.getElementById("pickList").innerHTML = picks.slice().reverse().map(p => { const x = p[lang]; return `
   <article class="pick">
     <div class="art">${art[p.art]}</div>
     <div class="body">
