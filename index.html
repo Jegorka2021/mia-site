@@ -150,10 +150,10 @@ footer h3{color:var(--bg);margin-bottom:12px}
           <rect x="4" y="6" width="176" height="164" fill="#000" opacity=".08"/>
           <rect width="176" height="164" fill="var(--sticky)"/>
           <rect width="176" height="22" fill="#000" opacity=".05"/>
-          <text x="16" y="50" class="note-txt" font-size="26" fill="#26302a" font-weight="700" data-i="n0">Tomorrow:</text>
-          <text x="16" y="84" class="note-txt" font-size="24" fill="#26302a" data-i="n1">1. a lamp</text>
-          <text x="16" y="114" class="note-txt" font-size="24" fill="#26302a" data-i="n2">2. a shelf</text>
-          <text x="16" y="144" class="note-txt" font-size="24" fill="#26302a" textLength="148" lengthAdjust="spacingAndGlyphs" data-i="n3">3. something green</text>
+          <text x="16" y="50" class="note-txt" font-size="26" fill="#26302a" font-weight="700" data-i="n0">Next:</text>
+          <text x="16" y="84" class="note-txt" font-size="24" fill="#26302a" data-i="n1">1. a desk</text>
+          <text x="16" y="114" class="note-txt" font-size="24" fill="#26302a" data-i="n2">2. a chair</text>
+          <text x="16" y="144" class="note-txt" font-size="24" fill="#26302a" textLength="148" lengthAdjust="spacingAndGlyphs" data-i="n3">3. get organized</text>
         </g>
         <g transform="translate(200 400)">
           <ellipse cx="40" cy="96" rx="58" ry="8" fill="#000" opacity=".08"/>
@@ -183,11 +183,11 @@ footer h3{color:var(--bg);margin-bottom:12px}
   <section class="band" id="picks">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-i="picksH">From the sticky note</h2>
-        <p data-i="picksP">Episode 2 ended with a short list on the wall. These are the kinds of things worth looking at, with what to check before you pick one.</p>
+        <h2 data-i="picksH">From the sticky notes</h2>
+        <p data-i="picksP">Every list on Mia's wall turns into a few picks here: the things from the story, newest first, with what to check before you choose one.</p>
       </div>
       <div class="picks" id="pickList"></div>
-      <p class="small" style="margin-top:16px" data-i="picksNote">The lamp, shelf and plant buttons open the exact products from Episodes 3 to 5; the kettle button opens Amazon search results. Prices and availability are shown on Amazon and change often.</p>
+      <p class="small" style="margin-top:16px" data-i="picksNote">The desk, lamp, shelf and plant buttons open the exact products from Episodes 3 to 6; the kettle button opens Amazon search results. Prices and availability are shown on Amazon and change often.</p>
     </div>
   </section>
 
@@ -195,7 +195,7 @@ footer h3{color:var(--bg);margin-bottom:12px}
     <div class="wrap">
       <div class="sec-head">
         <h2 data-i="epsH">The story so far</h2>
-        <p data-i="epsP">Short episodes on Instagram. Follow along to see the apartment change, one small thing at a time.</p>
+        <p data-i="epsP">Short episodes on Instagram, newest first. Follow along to see the apartment change, one small thing at a time.</p>
       </div>
       <div class="eps" id="epList"></div>
     </div>
@@ -228,17 +228,17 @@ const T = {
     tag:"Fictional AI character", follow:"Follow on Instagram", h1:"One room at a time.",
     lead:"I'm Mia, 29, starting over in a small, almost empty apartment. <strong>This is where the little things from my story live</strong>, so you can find them too. Every pick here is a researched suggestion, not a personal review: I'm a fictional AI character.",
     cta1:"See this week's picks", cta2:"Watch the story",
-    wall:"Mia's wall: a sunny window, a polaroid of Mia and a yellow sticky note listing a lamp, a shelf and something green",
+    wall:"Mia's wall: a sunny window, a polaroid of Mia and a yellow sticky note listing a desk, a chair and getting organized",
     ava:"Portrait of Mia, a fictional AI character",
-    pol:"day one", n0:"Tomorrow:", n1:"1. a lamp", n2:"2. a shelf", n3:"3. something green",
+    pol:"day one", n0:"Next:", n1:"1. a desk", n2:"2. a chair", n3:"3. get organized",
     discLabel:"Disclosure",
     disc:"<strong>Ad disclosure:</strong> the buttons on this page are affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Mia is a fictional AI character, so nothing here is a first-hand review; check details, sizes and current prices on Amazon before you buy.",
-    picksH:"From the sticky note",
-    picksP:"Episode 2 ended with a short list on the wall. These are the kinds of things worth looking at, with what to check before you pick one.",
-    picksNote:"The lamp, shelf and plant buttons open the exact products from Episodes 3 to 5; the kettle button opens Amazon search results. Prices and availability are shown on Amazon and change often.",
+    picksH:"From the sticky notes",
+    picksP:"Every list on Mia's wall turns into a few picks here: the things from the story, newest first, with what to check before you choose one.",
+    picksNote:"The desk, lamp, shelf and plant buttons open the exact products from Episodes 3 to 6; the kettle button opens Amazon search results. Prices and availability are shown on Amazon and change often.",
     buy:"See options on Amazon",
     epsH:"The story so far",
-    epsP:"Short episodes on Instagram. Follow along to see the apartment change, one small thing at a time.",
+    epsP:"Short episodes on Instagram, newest first. Follow along to see the apartment change, one small thing at a time.",
     watch:"Watch on Instagram", soon:"Coming soon",
     aboutH:"About this page",
     about1:"Mia Bennett is a fictional character created with AI tools. Her story, photos and videos are made up and labelled as AI-generated on Instagram.",
@@ -250,17 +250,17 @@ const T = {
     tag:"Fiktivní AI postava", follow:"Sledovat na Instagramu", h1:"Pokoj po pokoji.",
     lead:"Jsem Mia, je mi 29 a začínám znovu v malém, skoro prázdném bytě. <strong>Tady najdete drobnosti z mého příběhu</strong>, abyste si je mohli najít taky. Každý tip je dohledaný návrh, ne osobní recenze: jsem fiktivní AI postava.",
     cta1:"Tipy tohoto týdne", cta2:"Sledovat příběh",
-    wall:"Miina zeď: slunné okno, polaroid s Miou a žlutý lísteček se seznamem: lampa, polička a něco zeleného",
+    wall:"Miina zeď: slunné okno, polaroid s Miou a žlutý lísteček se seznamem: stůl, židle a udělat pořádek",
     ava:"Portrét Mii, fiktivní AI postavy",
-    pol:"den první", n0:"Zítra:", n1:"1. lampa", n2:"2. polička", n3:"3. něco zeleného",
+    pol:"den první", n0:"Další:", n1:"1. stůl", n2:"2. židle", n3:"3. udělat pořádek",
     discLabel:"Upozornění",
     disc:"<strong>Upozornění na reklamu:</strong> tlačítka na této stránce jsou affiliate odkazy. Jako partner programu Amazon Associates získávám provizi z kvalifikovaných nákupů, a to bez jakýchkoli nákladů navíc pro vás. Mia je fiktivní AI postava, takže tu nenajdete recenze z vlastní zkušenosti; podrobnosti, rozměry a aktuální ceny si před nákupem ověřte na Amazonu.",
-    picksH:"Z lístečku na zdi",
-    picksP:"Druhý díl skončil krátkým seznamem na zdi. Tady jsou věci, které stojí za pozornost, a na co se podívat, než si nějakou vyberete.",
-    picksNote:"Tlačítka u lampy, polic a rostliny otevřou přesně ty produkty ze 3. až 5. dílu; tlačítko u konvice otevře výsledky hledání na Amazonu. Ceny a dostupnost uvidíte na Amazonu a často se mění.",
+    picksH:"Z lístečků na zdi",
+    picksP:"Každý seznam na Miině zdi se tu promění v pár tipů: věci z příběhu, nejnovější nahoře, a na co se podívat, než si vyberete.",
+    picksNote:"Tlačítka u stolu, lampy, polic a rostliny otevřou přesně ty produkty ze 3. až 6. dílu; tlačítko u konvice otevře výsledky hledání na Amazonu. Ceny a dostupnost uvidíte na Amazonu a často se mění.",
     buy:"Zobrazit na Amazonu",
     epsH:"Příběh zatím",
-    epsP:"Krátké díly na Instagramu. Sledujte, jak se byt mění, jedna malá věc za druhou.",
+    epsP:"Krátké díly na Instagramu, nejnovější nahoře. Sledujte, jak se byt mění, jedna malá věc za druhou.",
     watch:"Přehrát na Instagramu", soon:"Už brzy",
     aboutH:"O této stránce",
     about1:"Mia Bennett je fiktivní postava vytvořená pomocí AI nástrojů. Její příběh, fotky i videa jsou smyšlené a na Instagramu označené jako vytvořené AI.",
@@ -271,6 +271,7 @@ const T = {
 };
 
 const art = {
+  desk:`<svg viewBox="0 0 120 130" aria-hidden="true"><ellipse cx="60" cy="122" rx="46" ry="5" fill="#000" opacity=".08"/><rect x="22" y="40" width="76" height="6" rx="2" fill="#26302a"/><rect x="28" y="46" width="4" height="14" fill="#26302a"/><rect x="88" y="46" width="4" height="14" fill="#26302a"/><rect x="40" y="26" width="16" height="14" rx="2" fill="#fbfaf6" stroke="#26302a" stroke-width="2"/><path d="M78 40 c0 -10 -4 -18 -2 -24 c4 6 8 14 2 24" fill="#8fa58a"/><rect x="10" y="60" width="100" height="8" rx="2" fill="#26302a"/><rect x="40" y="52" width="34" height="8" rx="2" fill="#dfe5d6"/><path d="M18 68 L40 118 M40 68 L18 118 M80 68 L102 118 M102 68 L80 118" stroke="#26302a" stroke-width="4" stroke-linecap="round"/></svg>`,
   lamp:`<svg viewBox="0 0 120 130" aria-hidden="true"><ellipse cx="60" cy="122" rx="30" ry="5" fill="#000" opacity=".08"/><rect x="44" y="112" width="32" height="8" rx="2" fill="#26302a"/><rect x="58" y="86" width="4" height="28" fill="#26302a"/><rect x="36" y="10" width="48" height="80" rx="2" fill="#f2e3c6"/><rect x="60" y="10" width="24" height="80" fill="#000" opacity=".06"/><rect x="36" y="86" width="48" height="4" fill="#fff3cf"/></svg>`,
   shelf:`<svg viewBox="0 0 120 130" aria-hidden="true"><rect x="10" y="40" width="100" height="10" rx="2" fill="#c9a98a"/><rect x="10" y="48" width="100" height="3" fill="#000" opacity=".12"/><rect x="10" y="88" width="100" height="10" rx="2" fill="#c9a98a"/><rect x="10" y="96" width="100" height="3" fill="#000" opacity=".12"/><rect x="20" y="14" width="10" height="26" fill="#8fa58a"/><rect x="32" y="18" width="8" height="22" fill="#e8c7ba"/><rect x="42" y="12" width="9" height="28" fill="#26302a"/><circle cx="88" cy="30" r="10" fill="#f5e08a"/><rect x="70" y="62" width="26" height="26" rx="4" fill="#fbfaf6" stroke="#26302a" stroke-width="2"/><path d="M24 88 c0 -14 22 -14 22 0z" fill="#8fa58a"/></svg>`,
   plant:`<svg viewBox="0 0 120 130" aria-hidden="true"><ellipse cx="60" cy="122" rx="30" ry="5" fill="#000" opacity=".08"/><path d="M38 78 h44 l-6 42 h-32z" fill="#e8c7ba"/><path d="M60 78 h22 l-6 42 h-16z" fill="#000" opacity=".07"/><path d="M60 78 c-34 -14 -46 -46 -26 -66 c6 26 20 44 26 66" fill="#8fa58a"/><path d="M60 78 c30 -12 48 -38 34 -70 c-14 22 -28 46 -34 70" fill="#6f8a6a"/><path d="M60 78 c-6 -34 4 -56 12 -72 c6 28 0 50 -12 72" fill="#7f9a79"/></svg>`,
@@ -278,6 +279,13 @@ const art = {
 };
 
 const picks = [
+  {art:"desk", asin:"B09TW8Z7R5",
+   en:{ep:"from Episode 6", name:"GreenForest no-assembly folding desk",
+       why:"The desk from Episode 6: it arrives folded flat and opens in seconds, no tools. A small work corner with room for a laptop, a notebook and a mug on the raised back shelf.",
+       look:["About 27.3 x 22 in, 31.9 in tall when open","Folds to about 1.5 in thick for storage","Black top and X-shaped metal legs; check colours and the current price in the listing"]},
+   cs:{ep:"z 6. dílu", name:"Skládací stůl GreenForest bez montáže",
+       why:"Stůl z 6. dílu: přijde složený naplocho a rozloží se za pár vteřin, bez nářadí. Malý pracovní kout pro notebook, sešit a hrnek na vyvýšené zadní poličce.",
+       look:["Asi 69 × 56 cm, po rozložení vysoký 81 cm","Složený má jen asi 4 cm, schová se kamkoli","Černá deska a kovové nohy do X; barvy a aktuální cenu ověřte v nabídce"]}},
   {art:"lamp", asin:"B074XPNS3Z",
    en:{ep:"from Episode 3", name:"Aooshine small table lamp",
        why:"The lamp from Episode 3: a tall linen shade on a small black base. Small enough to sit on a moving box next to the bed.",
@@ -323,7 +331,10 @@ const episodes = [
    cs:{n:"4. díl", t:"Místo pro věci", d:"Dvě police, pár šroubů a jeden křivý první pokus. Dvě věci hotové, jedna zbývá."}},
   {url:"https://www.instagram.com/reel/DgZcLYKhuDs/",
    en:{n:"Episode 5", t:"Something Green", d:"A little golden pothos on the new shelf. The sticky note list is done."},
-   cs:{n:"5. díl", t:"Něco zeleného", d:"Malý potos na nové polici. Seznam na lístečku je hotový."}}
+   cs:{n:"5. díl", t:"Něco zeleného", d:"Malý potos na nové polici. Seznam na lístečku je hotový."}},
+  {url:"https://www.instagram.com/reel/Dgd4h6XB8MX/",
+   en:{n:"Episode 6", t:"A Corner to Work", d:"Working from bed wasn't cozy. A new list, a desk that unfolds in seconds and a suitcase for a chair."},
+   cs:{n:"6. díl", t:"Kout na práci", d:"Práce z postele útulná nebyla. Nový seznam, stůl, který se rozloží za pár vteřin, a kufr místo židle."}}
 ];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -358,7 +369,7 @@ function render(lang) {
     </div>
   </article>`; }).join("");
 
-  document.getElementById("epList").innerHTML = episodes.map(e => { const x = e[lang]; return `
+  document.getElementById("epList").innerHTML = episodes.slice().reverse().map(e => { const x = e[lang]; return `
   <article class="ep${e.url ? "" : " next"}">
     <span class="n">${esc(x.n)}</span>
     <h3>${esc(x.t)}</h3>
